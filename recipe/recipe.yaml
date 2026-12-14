@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.5.0"
+  version: "2.5.1"
   # verify against a known latest python
   python_check_max: "3.14"
   # avoid python 3_x absent from:
@@ -14,8 +14,8 @@ recipe:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/f/frozendict/frozendict-${{ version }}.tar.gz
-  sha256: 336de5e7fd05b73ef07a3da368c986c68fd63fbcf9c41340d18e45d6d03e9a4c
+  url: https://files.pythonhosted.org/packages/source/f/frozendict/frozendict-${{ version }}.tar.gz
+  sha256: b79b0c133220c5976ff05b8bfe3c1215119caa6255f477a309151fd5e2c2c0c3
 
 build:
   number: 0
